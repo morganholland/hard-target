@@ -18,6 +18,7 @@ Your home address, phone, relatives and income band are on sale for a few dollar
 | Route | Cost | Good for |
 | --- | --- | --- |
 | Agent prompt [P4](../prompts/P4-data-broker-opt-out-sweep.md) | Your time to supervise | People who want control and a log |
+| [f*ck Data Brokers](https://databrokers.dev/) | Free MIT-licensed local tool; optional paid managed service | Preparing registry-based requests through your own mailbox; no broker search or deletion proof |
 | [EasyOptOuts](https://easyoptouts.com) | About $20 a year | Cheapest set-and-forget |
 | [Optery](https://www.optery.com) | Free scan, paid removal tiers | Seeing proof screenshots |
 | [DeleteMe](https://joindeleteme.com) | About $100+ a year | Family plans, human follow-up |

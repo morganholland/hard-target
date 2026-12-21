@@ -255,6 +255,7 @@ Your home address, phone, relatives and income band are on sale for a few dollar
 | Route | Cost | Good for |
 | --- | --- | --- |
 | Agent prompt [P4](#p4-data-broker-opt-out-sweep) | Your time to supervise | People who want control and a log |
+| [f*ck Data Brokers](https://databrokers.dev/) | Free MIT-licensed local tool; optional paid managed service | Preparing registry-based requests through your own mailbox; no broker search or deletion proof |
 | [EasyOptOuts](https://easyoptouts.com) | About $20 a year | Cheapest set-and-forget |
 | [Optery](https://www.optery.com) | Free scan, paid removal tiers | Seeing proof screenshots |
 | [DeleteMe](https://joindeleteme.com) | About $100+ a year | Family plans, human follow-up |
@@ -770,6 +771,7 @@ Figures and cases were checked on 18 November 2026. Settings paths change often,
 - [TechCrunch on the Gravy Analytics breach](https://techcrunch.com/2025/01/13/gravy-analytics-data-broker-breach-trove-of-location-data-threatens-privacy-millions/)
 - [EFF on Android Advanced Protection](https://www.eff.org/deeplinks/2025/06/googles-advanced-protection-arrives-android-should-you-use-it) and [Apple on Lockdown Mode](https://support.apple.com/en-al/guide/platform-support/supd3139bab8/web)
 - [California DROP](https://privacy.ca.gov/DROP/) and [CalPrivacy processing and status windows](https://privacy.ca.gov/2026/07/drop-data-broker-deletions-how-do-they-work/)
+- [f*ck Data Brokers official site](https://databrokers.dev/) and [source repository](https://github.com/gary23w/f-ck_data_brokers) on scope, licensing and limitations
 - [CNN on the Arup deepfake fraud](https://abc17news.com/money/cnn-business-consumer/2024/05/16/british-engineering-giant-arup-revealed-as-25-million-deepfake-scam-victim/)
 - [Cloud Security Alliance on browser-agent prompt injection](https://labs.cloudsecurityalliance.org/research/csa-research-note-agentic-blabbering-ai-browser-phishing-202/) and [AI training opt-out guide](https://www.xray.tech/post/how-to-stop-chatgpt-claude-gemini-training-on-your-data)
 - [The Record on the Texas smart-TV lawsuits](https://therecord.media/texas-sues-5-smart-tv-makers-over-acr-tech)
